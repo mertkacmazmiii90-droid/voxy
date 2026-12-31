@@ -358,13 +358,10 @@ public class VoxyRenderSystem {
         glViewport(dims[0], dims[1], dims[2], dims[3]);
 
         {//Reset state manager stuffs
-            glStateManager._glUseProgram(0);
             glUseProgram(0);
             glStateManager._enableDepthTest();
             glEnable(GL_DEPTH_TEST);
             glDisable(GL_STENCIL_TEST);
-
-            glStateManager._glBindVertexArray(0);//Clear binding
             glBindVertexArray(0);
 
             glStateManager._activeTexture(GlConst.GL_TEXTURE1);
